@@ -1,0 +1,18 @@
+:root {
+  color-scheme: light;
+  --ivory: #f5f3ec;
+  --ivory-2: #e9edf2;
+  --paper: rgba(251, 250, 245, .88);
+  --blue: #12396f;
+  --blue-2: #2d70b9;
+  --blue-dark: #07182f;
+  --gold: #b38a3e;
+  --gold-light: #ead7a1;
+  --ink: #172238;
+  --muted: #6c7687;
+  --line: rgba(66, 85, 111, .22);
+  --danger: #8c4152;
+  --shadow: 0 18px 50px rgba(19, 36, 60, .16);
+  --serif: "Noto Serif SC", "Songti SC", "SimSun", serif;
+  --sans: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
